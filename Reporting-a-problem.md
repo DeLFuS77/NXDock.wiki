@@ -1,6 +1,7 @@
 # Reporting a problem
 
-NXDock is still being tested, so every report helps, however small. Open an
+NXDock is a beta that has not been tested in depth yet, so it may still have bugs and errors, and every report
+helps, however small. Open an
 [issue](https://github.com/DeLFuS77/NXDock/issues/new/choose) and choose **Bug report**. Questions are also welcome on
 [Discord](https://discord.gg/acQVZSEBR).
 

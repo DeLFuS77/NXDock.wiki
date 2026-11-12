@@ -44,6 +44,6 @@ language is used unless another is chosen.
 
 ## Tested
 
-Each release is tested with DBI as a reference. Results on other consoles, firmware and setups are welcome: say what
-works and what does not on [Discord](https://discord.gg/acQVZSEBR) or in an
+NXDock is a beta: each release is tested with DBI as a reference, but not yet on many consoles, firmware and setups.
+Your results are welcome: say what works and what does not on [Discord](https://discord.gg/acQVZSEBR) or in an
 [issue](https://github.com/DeLFuS77/NXDock/issues/new/choose).

@@ -1,5 +1,7 @@
 # Questions and problems
 
+> NXDock is a beta: if something here does not help, [report the problem](Reporting-a-problem).
+
 ## NXDock does not find my library app
 
 - Turn on **Install over the network** in the Settings of Switch Library Manager Web (2.0.5 or newer).
