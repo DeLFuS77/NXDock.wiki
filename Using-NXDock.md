@@ -84,10 +84,25 @@ Everything that installs goes to the same queue, all or nothing.
   of saves by themselves, the screen while installing and Compress games.
 - **Notices:** the effect when the queue ends, the low battery notice and a message to the phone when the queue
   ends.
-- **Look:** language, theme, sounds, animations, the game in focus and vibration on touch.
+- **Look:** language, theme, style, sounds, animations, the game in focus and vibration on touch.
 - **NXDock:** look for a new version, say at start when one is out, and go back to the version before. A new version
   is put in place only after its signature is checked.
 - **HOME menu:** a shortcut that opens NXDock from the HOME menu with all the memory of a game, so it installs
   faster than from the Album. It is made on the console, to the SD card, and needs sigpatches like any homebrew
   shortcut. Made again, it is updated; it can be removed.
 - **Connect by hand:** the address and the key of the library app, for an app outside your network or behind a proxy.
+
+### Styles
+
+Settings › Look › Style dresses NXDock in one of four styles, the same as the colours of NXPress. Each one works with
+the light and the dark theme:
+
+- **NXDock:** its own blue, with a slow blue and violet light behind.
+- **RuneStone:** old stone with runes that light up, and a cyan that glows; parchment in the light theme.
+- **Vampire:** a cold night of full moon, with clouds, bare branches and embers rising.
+- **Huntress:** armour in deep space, with the green of a visor, marked corners, stars and titles in capitals.
+
+With the row Style in focus, the four styles show as cards with a small picture of each: tap one, or press left and
+right. The change shows at once and is kept for the next time. A style changes the background, the panels, the
+frames, the main colour (focus, buttons and progress) and the opening; green, orange and red still mean done, a
+warning and an error. With gentle animations, or none, the scene of a style stays still.
