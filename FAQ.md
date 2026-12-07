@@ -1,6 +1,6 @@
 # Questions and problems
 
-> NXDock is a beta: if something here does not help, [report the problem](Reporting-a-problem).
+> If something here does not help, [report the problem](Reporting-a-problem).
 
 ## NXDock does not find my library app
 

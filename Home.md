@@ -5,8 +5,7 @@ NXDock is a homebrew installer for the Nintendo Switch. It installs your own NSP
 also from the SD card, a USB disk, MTP or NS-USBloader. Installing it, its requirements and pairing it with the
 library app are in the [README](https://github.com/DeLFuS77/NXDock#readme).
 
-> **NXDock is a beta.** It has not been tested in depth yet, so it may still have bugs and errors. Any problem you
-> find helps: [report it](Reporting-a-problem) or tell on [Discord](https://discord.gg/acQVZSEBR).
+> Any problem you find helps: [report it](Reporting-a-problem) or tell on [Discord](https://discord.gg/acQVZSEBR).
 
 ## Pages
 
